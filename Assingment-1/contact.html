@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+        #abc{
+            background-color: blanchedalmond;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+        }
+        #links a{
+            color: black;
+            text-decoration: none;
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+        #links{
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+        *{
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+       
+    </style>
+</head>
+<body>
+    <header>
+    <nav id="abc">
+        <div>
+        <strong style="font-size: larger;">📖Book's Cafe</strong>
+        </div>
+        <ul id="links">
+        <li><a id="home"  href="home.html" target="_blank">Home</a></li>
+        <li><a id="book" href="books.html" target="_blank">Books</a></li>
+        <li><a id="about" href="about.html" target="_blank">About</a></li>
+        <li><a id="contact" href="contact.html" target="_blank">Contact</a></li>
+        <li><a id="cart" href="cart.html" target="_blank">🛒Cart<span>0</span></a></li>
+        <li><a id="login" href="login.html" target="_blank">Login</a></li>
+       </ul>
+    
+    </nav>
+    </header>
+    <main>
+        <div style="background-color: saddlebrown; height: 100px;">
+           <h1> Get In Touch</h1>
+           <strong>Have a question or feedback? We'd love to hear from you</strong>
+        </div>
+    <div style="background-color: bisque; height: 600px;"><br>
+        <div style="background-color: rgb(239, 232, 232); height: 400px; width: 350px; text-align:center; margin: auto;" > 
+        <br>    
+        <form>
+           <h2>Send us a Message</h2><br>
+           <strong>We typically reply within 24 hours</strong><br>
+           <label> Your Name *</label>
+           <br>
+           <input type="text" placeholder="Enter your name." required>
+           <br>
+
+           <label> Email*</label>
+           <br>
+           <input type="email" placeholder="you@example.com" required>
+           <br>
+           <label>subject</label>
+           <br>
+           <input type="text" placeholder="General inquriy" required>
+           <br>
+           <label>Your Message*</label>
+           <br>
+          <textarea name="message" placeholder="Tell us what's on your mind..." rows="7"></textarea>
+           <br>
+           <button type="submit"><b>send message</b></button>
+     </form>
+     <br>
+     </div>
+     <br>
+     <div style="background-color: rgb(239, 232, 232);">
+          <b>Other Ways to Reach Us</b>
+          <strong>
+            <br>
+            📧 
+            Email: hello@book'scafe.in
+            <br>
+            📞 Phone: +9185-200-45-740
+             <br>
+            📍 Address: Phase-1 Limbodi, Indore, Madhya Pradesh 452001
+             <br>
+            🕒 Hours: Mon-Sat, 10:00 AM - 7:00 PM</strong>
+     </div>
+     </div>
+    </main>
+</body>
+</html>

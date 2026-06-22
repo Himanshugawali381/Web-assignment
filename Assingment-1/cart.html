@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+<style>
+        #abc{
+            background-color: blanchedalmond;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+        }
+        #links a{
+            color: black;
+            text-decoration: none;
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+        #links{
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+       
+    </style>
+</head>
+<body>
+    <header>
+    <nav id="abc">
+        <div>
+        <strong style="font-size: larger;">📖Book's Cafe</strong>
+        </div>
+        <ul id="links">
+        <li><a id="home"  href="home.html" target="_blank">Home</a></li>
+        <li><a id="book" href="books.html" target="_blank">Books</a></li>
+        <li><a id="about" href="about.html" target="_blank">About</a></li>
+        <li><a id="contact" href="contact.html" target="_blank">Contact</a></li>
+        <li><a id="cart" href="cart.html" target="_blank">🛒Cart<span>0</span></a></li>
+        <li><a id="login" href="login.html" target="_blank">Login</a></li>
+       </ul>
+    
+    </nav>
+    </header>
+    <main>
+        <div style="background-color: blanchedalmond; height: 300px;">
+            <h1 style="color: saddlebrown;">🛒 Your Shopping Cart</h1>
+            <br><br>
+            <div style="background-color: azure; height: 100px; width: 500px;">
+                <strong>Your cart is Empty</strong><br>
+                <strong>Looks like you haven't added books yet.</strong>
+                <br>
+                <div style="background-color: sienna; height: 50px; width: 200px;">
+                <a style="color: black;" href="/Day -2/Day-4/Day4-Html5/Assingment-1/books.html">📖Browse books</a>
+            
+            </div>
+        </div>
+        </div>
+    </main>
+</body>
+</html>
